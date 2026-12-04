@@ -239,7 +239,7 @@ Gebruik deze functie om een simulatie te maken waarin je de temperatuur als func
 ```
 <!-- #endregion -->
 
-```python
+```python tags=["NB3_check_const_temp"]
 # ruimte voor uitwerking
 
 particles = []
@@ -345,7 +345,7 @@ Wat zou je als verklaring hiervoor geven?
 
 <!-- #endregion -->
 
-```python
+```python tags=["NB3_plot_pres"]
 particles = []
 pressures = np.zeros(100, dtype=float)
 times = np.linspace(1, 100, 100)
